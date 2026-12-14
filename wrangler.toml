@@ -1,0 +1,12 @@
+name = "droplens"
+pages_build_output_dir = "out"
+compatibility_date = "2026-12-01"
+
+[vars]
+TRIAL_DAYS = "7"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "droplens"
+database_id = "6dc0e4db-f934-4e4a-9d91-993a403d23da"
+migrations_dir = "migrations"
