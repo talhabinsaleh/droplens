@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /app
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://droplens-7n1.pages.dev/sitemap.xml
